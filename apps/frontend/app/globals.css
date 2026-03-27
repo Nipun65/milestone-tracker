@@ -1,0 +1,15 @@
+@config "../tailwind.config.js";
+@import "tailwindcss";
+
+.input {
+  @apply w-full mt-1 px-4 py-2 rounded-xl border border-gray-300 
+  focus:outline-none focus:ring-2 focus:ring-black transition;
+}
+
+.input-error {
+  @apply border-red-500 focus:ring-red-500;
+}
+
+.error-text {
+  @apply text-xs text-red-500 mt-1;
+}
