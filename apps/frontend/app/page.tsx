@@ -147,7 +147,7 @@ export default function Home() {
               )}
             </div>
 
-            <button className="w-full bg-black text-white py-3 rounded-xl font-medium hover:bg-gray-800 transition">
+            <button className="w-full bg-black text-white py-3 rounded-xl font-medium hover:bg-gray-800 transition cursor-pointer">
               Add Milestone
             </button>
           </form>
@@ -169,7 +169,7 @@ export default function Home() {
                       deleteMilestone(m.id);
                       fetchData();
                     }}
-                    className="text-red-500 text-xs"
+                    className="text-red-500 text-xs cursor-pointer"
                   >
                     Delete
                   </button>
