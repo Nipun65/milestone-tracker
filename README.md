@@ -1,19 +1,42 @@
-# Milestone Tracker
+🚀 Milestone Tracker
+A simple and scalable milestone tracking application with a frontend and
+backend setup.
+---
+📦 Project Setup
+Follow the steps below to run the project locally.
 
-## Setup
-
-### 1. Install dependencies
-```bash
+1️⃣ Install Root Dependencies
+``` bash
 npm install
-
-### 2. Install frontend dependencies
+```
+---
+2️⃣ Install Frontend Dependencies
+``` bash
 cd apps/frontend
 npm install
-
-### 3. Install backend dependencies
+```
+---
+3️⃣ Install Backend Dependencies
+``` bash
 cd apps/backend
 npm install
-
-### 4. run the file from the root folder
+```
+---
+4️⃣ Run the Application
+Make sure you're back in the root directory:
+``` bash
 cd ../..
 npm run dev
+```
+---
+🛠️ Tech Stack
+Frontend: React
+Backend: Node.js / Express
+Package Manager: npm
+---
+---
+✅ Notes
+Ensure Node.js is installed on your system.
+Run all commands in sequence for proper setup.
+Use separate terminals if needed for frontend/backend during
+development.
